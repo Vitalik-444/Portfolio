@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About me</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+<nav>
+  <span class="nav-logo" onclick="showTab('about')">About Me</span>
+  <ul class="nav-links">
+    <li><a onclick="showTab('about')"   data-tab="about">About</a></li>
+    <li><a onclick="showTab('posts')"   data-tab="posts">Posts</a></li>
+    <li><a onclick="showTab('photos')"  data-tab="photos">Photos</a></li>
+    <li><a onclick="showTab('contact')" data-tab="contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-content">
+  <div class="wrapper">
+
+    <aside class="sidebar">
+      <div class="card">
+        <div class="avatar-wrap">
+          <div class="avatar">VP</div>
+          <p class="user-name">Pidgaetskiy Vitaliy</p>
+          <p class="user-meta">
+            &#128231; ipz254_pvs@student.ztu.edu.ua<br>
+            &#127874; September 3, 2008
+          </p>
+        </div>
+        <div class="stats-row">
+          <div class="stat">
+            <div class="stat-num">45</div>
+            <div class="stat-lbl">Posts</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">90</div>
+            <div class="stat-lbl">Followers</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">70</div>
+            <div class="stat-lbl">Following</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <section class="tab-section active" id="tab-about">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-block">
+            <h3>Biography</h3>
+            <p>Hi, I'm a software engineering student. I'm currently studying at university. I love making layouts and writing code.</p>
+          </div>
+          <div class="about-block">
+            <h3>Interests</h3>
+            <div class="tags" style="margin-top:4px">
+              <span class="tag green">Programming</span>
+              <span class="tag orange">Football</span>
+              <span class="tag red">Racing</span>
+              <span class="tag red">Music</span>
+              <span class="tag green">Games</span>
+              <span class="tag orange">Gym</span>
+
+
+            </div>
+          </div>
+          <div class="about-block" style="grid-column: 1 / -1">
+            <h3>More About me</h3>
+            <p>Computer Science student. I mostly write code in C and JavaScript. I enjoy benchmarking algorithms and comparing data structures for performance.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-section" id="tab-posts">
+        <div class="section-header">
+          <h2 class="section-title">Posts</h2>
+          <a href="#" class="section-link">All posts &#8594;</a>
+        </div>
+        <div class="posts-grid">
+          <div class="post-card">
+            <div class="post-img "><img src="Screenshot_1.png" class="image" alt=""></div>
+            <br>
+            <div class="post-body">
+              <p class="post-title">One of my First C Project</p>
+              <p class="post-text">Performing insertion sort on an array...
+              </p>
+              <br>
+              <p class="post-date">November 3, 2025</p>
+            </div>
+          </div>
+          <div class="post-card">
+            <div class="post-img "><img src="https://tripmydream.cc/travelhub/travel/blocks/17/4211/block_174211.jpg?v1" class="image"></div>
+            <br>
+            <div class="post-body">
+              <p class="post-title">Trip to Lviv</p>
+              <p class="post-text">Had an amazing weekend — in a beautiful city. Highly recommend it...</p>
+              <p class="post-date">March 21, 2025</p>
+            </div>
+          </div>
+          <div class="post-card">
+            <div class="post-img"><img src="footbal.jpg" alt="" class="image"></div>
+            <br>
+            <div class="post-body">
+              <p class="post-title">Polissya match</p>
+              <p class="post-text">A magical end of the season.Hard game against Kryvbas, and qualifying into the conference league </p>
+              <p class="post-date">May 25, 2025</p>
+            </div>
+          </div>
+          <div class="post-card">
+            <div class="post-img"><img src="sea.jpg" alt="" class="image"></div>
+            <br>
+            <div class="post-body">
+              <p class="post-title">Voyage to Bulgaria</p>
+              <p class="post-text">Amazing summer holiday in Bulgarian camp with school</p>
+              <br>
+              <p class="post-date">July 17, 2025</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section class="tab-section" id="tab-photos">
+        <div class="section-header">
+          <h2 class="section-title">Photos</h2>
+          <a href="#" class="section-link">All photos →</a>
+        </div>
+        <div class="card" style="padding:16px">
+          <div class="gallery">
+            <div class="gallery-item "><img src="5397799372042474105.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="5397799372042474153.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="5397799372042474107.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="1.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="2.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="5397799372042474150.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="3.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="4.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="5.jpg" alt="" class="photo"></div>
+            <div class="gallery-item "><img src="6.jpg" alt="" class="photo"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-section" id="tab-contact">
+        <div class="section-header">
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <div class="card">
+          <p class="card-title">Get in touch</p>
+          <div class="contact-list">
+            <div class="contact-row">
+              <span class="contact-lbl">Address</span>
+              <span class="contact-val">Zhytomyr, Cathedral Square St 7/1.</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-lbl">Phone</span>
+              <span class="contact-val">+38 (063) 741-79-80</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-lbl">Email</span>
+              <span class="contact-val link"> ipz254_pvs@student.ztu.edu.ua</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-lbl">Telegram</span>
+              <span class="contact-val link">@ipz25_pvs</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-lbl">GitHub</span>
+              <span class="contact-val link">https://github.com/</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<footer>
+  <span class="footer-brand"></span>
+  <div class="footer-links">
+    <a href="https://github.com/">GitHub</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">Instagram</a>
+    <a href="#">Telegram</a>
+  </div>
+  <p class="footer-copy">© 2026 Pidgaetskiy Vitaliy</p>
+</footer>
+</body>
+<script src="main.js"></script>
+</html>
